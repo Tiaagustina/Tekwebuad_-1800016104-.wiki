@@ -1,5 +1,5 @@
 
-Instalasi NodeJS Pada Windows Versi 18
+Instalasi NodeJS Pada Windows 10
 
 1. Ulasan Mengenai Teknologi NodeJs ?
  
