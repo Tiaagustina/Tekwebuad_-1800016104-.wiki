@@ -1,5 +1,5 @@
 
-Instalasi NodeJS Pada Ubuntu Versi 18
+Instalasi NodeJS Pada Windows Versi 18
 
 1. Ulasan Mengenai Teknologi NodeJs ?
  
@@ -9,14 +9,21 @@ Instalasi NodeJS Pada Ubuntu Versi 18
  
 Ekosistem Sistem operasi diperangkat saya menggunakan windows 10.Untuk sistemnya menggunakan processor : Intel (R) core (TM)i5
 
-3. Langkah-Langkah melakukan Instalasi Nodejs pada sistem perasi komputer
+3. Langkah-Langkah melakukan Instalasi Nodejs pada sistem operasi komputer masing-masing
+
+1. Download Node.JS Installer pada website resminya di https://nodejs.org/download/
+
+2. Jalankan file msi yang sudah didownload.
+
+3. Ikuti petunjuk dan User Agreement. Dan tunggu sampai installasi selesai
+
+4. Kemudian restart computer kalian agar node js dapat terinstall dengan sempurna
+
+
 ![20200318_142545](https://user-images.githubusercontent.com/62325222/76936251-2f825b00-6925-11ea-925c-282391fcbaa9.jpg)
-![20200318_142607](https://user-
-images.githubusercontent.com/62325222/76936269-390bc300-6925-11ea-86b8-c0803eba081f.jpg)
+![20200318_142607](https://user-images.githubusercontent.com/62325222/76936616-cd762580-6925-11ea-9261-cbc9dcd21d7e.jpg)
 ![20200318_142702](https://user-images.githubusercontent.com/62325222/76936278-41fc9480-6925-11ea-804b-c0bf5bdb962c.jpg)
-![20200318_142726](https://user-
 ![20200318_143002](https://user-images.githubusercontent.com/62325222/76936420-84be6c80-6925-11ea-9eb2-283e06f20c13.jpg)
 ![20200318_143023](https://user-images.githubusercontent.com/62325222/76936432-89832080-6925-11ea-8209-81544b07506f.jpg)
 ![20200318_142726](https://user-images.githubusercontent.com/62325222/76936444-8e47d480-6925-11ea-8b65-f63917739bf2.jpg)
 ![20200318_142849](https://user-images.githubusercontent.com/62325222/76936455-9273f200-6925-11ea-9689-78837b2c0cba.jpg)
-
