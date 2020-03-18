@@ -8,6 +8,8 @@ Instalasi NodeJS Pada Windows Versi 18
 2. Ekosistem Sistem operasi pada perangkat anda 
  
 Ekosistem Sistem operasi diperangkat saya menggunakan windows 10.Untuk sistemnya menggunakan processor : Intel (R) core (TM)i5-4258U CPU @2.40GHZ. Untuk installed memory RAM 8GB.System Type : 64 Bit.
+![20200318_151744](https://user-images.githubusercontent.com/62325222/76939839-bafeea80-692b-11ea-96b6-b8e85ab0b6dd.jpg)
+
 
 3. Langkah-Langkah melakukan Instalasi Nodejs pada sistem operasi komputer masing-masing
 
